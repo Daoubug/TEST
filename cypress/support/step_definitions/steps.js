@@ -69,7 +69,7 @@ When('I click the menu button', () => {
 });
 
 When('I click logout', () => {
-  cy.get('#logout_sidebar_link').click({ force: true });
+  cy.get('#logout_sidebar_link').click();
 });
 
 Then('I should be on the login page', () => {
